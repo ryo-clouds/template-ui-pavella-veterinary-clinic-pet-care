@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dr. Maya Chen — Pavella Veterinary Clinic Template</title><meta name="description" content="Sample vet profile: senior and internal medicine.">
+<link rel="icon" href="assets/img/favicon.svg"><link rel="stylesheet" href="assets/css/app.css"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="paw"><img class="icon" src="assets/icons/paw.svg" alt="" aria-hidden="true" width="22" height="22"></span>Pavella</a>
+<button class="burger" aria-expanded="false" aria-label="Menu"><img class="icon" src="assets/icons/menu.svg" alt="" aria-hidden="true" width="22" height="22"></button>
+<nav aria-label="Main"><a href="index.html">Home</a><a href="services.html">Services</a><a href="vets.html" aria-current="page">Vets</a><a href="planner.html">Visit planner</a><a href="boarding.html">Boarding</a><a href="wellness.html">Wellness</a><a href="gallery.html">Gallery</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
+<a class="btn apricot" href="planner.html">Plan a visit</a>
+</div></header>
+<main id="main">
+<section><div class="wrap grid2">
+<div class="arch"><img id="vet-img" src="assets/img/collie-stethoscope.jpg" alt="Dr. Maya Chen examining a collie with a stethoscope (sample photo)"></div>
+<div><p class="eyebrow"><span id="vet-role">Senior &amp; internal medicine</span> <span class="sample">SAMPLE</span></p>
+<h1 id="vet-name">Dr. Maya Chen</h1><p class="stars"><span id="vet-rating">★ 4.9 · 212 sample reviews</span></p>
+<p class="lede" id="vet-bio">Fifteen years with senior dogs and cats; leads the clinic's senior screening programme. Sample biography.</p>
+<p><span class="chip">Dogs</span> <span class="chip">Cats</span> <span class="chip apricot">Adult</span> <span class="chip apricot">Senior</span></p>
+<div class="card"><h3>Typical visits</h3>
+<div class="price-row"><span>Senior health screen <span class="chip">45 min</span></span><span class="price">from $120</span></div>
+<div class="price-row"><span>Wellness exam <span class="chip">30 min</span></span><span class="price">from $65</span></div>
+<div class="price-row"><span>Vaccination visit <span class="chip">30 min</span></span><span class="price">from $45</span></div></div>
+<p style="margin-top:18px"><a class="btn apricot" href="planner.html?species=dog&amp;stage=senior">Plan a visit with Dr. Chen</a>
+<a class="btn ghost" href="vets.html">All vets</a></p></div></div></section></main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><span class="paw"><img class="icon" src="assets/icons/paw.svg" alt="" aria-hidden="true" width="22" height="22"></span>Pavella</a>
+<p>Veterinary clinic &amp; pet care website template. All clinic names, vets, prices and reviews are fictional <span class="sample">SAMPLE</span> data.</p>
+<p><a href="tel:+15550147788">(555) 014-7788</a> · hello@pavella.example<br>128 Willow Lane (sample address)</p></div>
+<div><h3>Clinic</h3><ul><li><a href="services.html">Services &amp; prices</a></li><li><a href="vets.html">Meet the vets</a></li><li><a href="wellness.html">Wellness plans</a></li><li><a href="about.html">About</a></li></ul></div>
+<div><h3>Plan</h3><ul><li><a href="planner.html">Visit planner</a></li><li><a href="boarding.html">Boarding estimator</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+<div><h3>Hours (sample)</h3><ul><li>Mon–Sat 08:00–19:00</li><li>Sunday closed</li><li>Urgent? Call first —</li><li>never wait on a form.</li></ul></div>
+</div>
+<p style="margin-top:28px"><small>© <span data-year>2026</span> Pavella template · Front-end only, not medical advice, no real-time booking. Built with plain HTML, CSS &amp; JavaScript.</small></p>
+</div></footer>
+<script src="assets/js/data.js"></script><script src="assets/js/photos/cat-dental.js"></script><script src="assets/js/photos/cat-exam.js"></script><script src="assets/js/photos/cat-grooming.js"></script><script src="assets/js/photos/collie-stethoscope.js"></script><script src="assets/js/photos/dog-grooming.js"></script><script src="assets/js/photos/hero-dog-exam.js"></script><script src="assets/js/photos/orange-cat.js"></script><script src="assets/js/photos/pomeranian-check.js"></script><script src="assets/js/photos/rabbit-vet.js"></script><script src="assets/js/photos/shepherd-exam.js"></script><script src="assets/js/photos.js"></script><script src="assets/js/app.js"></script>
+<script>(function(){var id=new URLSearchParams(location.search).get("vet");var v=(window.PAVELLA.vets||[]).filter(function(x){return x.id===id})[0];if(!v)return;
+document.title=v.name+" — Pavella Veterinary Clinic Template";
+document.getElementById("vet-name").textContent=v.name;
+document.getElementById("vet-role").textContent=v.role;
+document.getElementById("vet-rating").textContent="★ "+v.rating+" · "+v.reviews+" sample reviews";
+document.getElementById("vet-bio").textContent=v.bio;
+var img=document.getElementById("vet-img");img.src=v.img;img.alt=v.name+" examining a pet (sample photo)";})();</script></body></html>
